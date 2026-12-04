@@ -131,3 +131,29 @@ B.Tech – Computer Science and Artificial Intelligence
 GitHub: https://github.com/snehah296-cmd
 
 ---
+
+## Application Screenshots
+
+### 1. Homepage
+![Homepage](screenshots/homepage.png)
+
+### 2. Practice Dashboard
+![Practice Dashboard](screenshots/practice-choice.png)
+
+### 3. Resume Skill Detection
+![Skill Detection](screenshots/skill-detection.png)
+
+### 4. Practice Settings
+![Practice Settings](screenshots/practice-settings.png)
+
+### 5. Interview Practice
+![Practice Questions](screenshots/practice-questions.png)
+
+### 6. Test Results
+![Test Result](screenshots/test-result.png)
+
+### 7. AI Interview Analysis and test history
+![AI Analysis](screenshots/ai-analysis-and-test-history.png)
+
+### 8. Feedback
+![AI Analysis](screenshots/feedback.png)
