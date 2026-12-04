@@ -1,0 +1,120 @@
+.home-page {
+
+    min-height: 100vh;
+
+    background: #f8fafc;
+
+}
+
+.hero-section {
+
+    min-height: calc(100vh - 70px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+}
+
+.hero-content {
+
+    max-width: 800px;
+
+}
+
+.hero-content h1 {
+
+    font-size: 55px;
+
+    line-height: 1.15;
+
+    color: #1e293b;
+
+    margin-bottom: 20px;
+
+}
+
+.hero-content p {
+
+    font-size: 19px;
+
+    line-height: 1.7;
+
+    color: #64748b;
+
+    margin-bottom: 30px;
+
+}
+
+.hero-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+}
+
+.hero-buttons button {
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    background: #2563eb;
+
+    color: white;
+
+    transition: 0.3s;
+
+}
+
+.hero-buttons button:hover {
+
+    background: #1d4ed8;
+
+    transform: translateY(-2px);
+
+}
+
+@media (max-width: 768px) {
+
+    .hero-content h1 {
+
+        font-size: 38px;
+
+    }
+
+    .hero-content p {
+
+        font-size: 16px;
+
+    }
+
+}
+
+/* Card Hover Animation */
+
+.feature-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
